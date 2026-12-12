@@ -1,0 +1,10 @@
+Title: S4682 SCS
+Official Title: 
+Source: versions - Senate Committee Substitute SHH 12/3/2026 SCS
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+S4682 SCS SENATE COMMITTEE SUBSTITUTE FOR SENATE, No. 4682 STATE OF NEW JERSEY 222nd LEGISLATURE ADOPTED DECEMBER 3, 2026 Sponsored by: Senator  JOSEPH F. VITALE District 19 (Middlesex) SYNOPSIS Establishes collection of certain information related to vitamin K injections as vital statistic. CURRENT VERSION OF TEXT Substitute as adopted by the Senate Health, Human Services and Senior Citizens Committee. An Act concerning vital statistics, and supplementing chapter 8 of Title 26 of the Revised Statutes. Be It Enacted by the Senate and General Assembly of the State of New Jersey: 1. a. The provision of a vitamin K injection to a newborn shall be considered a vital statistic as the term is defined in R.S.26:8-1. b.    The State registrar, in consultation with the Commissioner of Health, shall, within 180 days after the effective date of this act, implement a system to collect data, listed in subsection c. of this section, related to the administration of, or declination of, the vitamin K injection offered to newborns.  The data collected pursuant to this act may not be linked to any other data collected as a vital statistic by the State registrar. c.     The State registrar shall collect for each live birth data on whether a vitamin K injection was given to the newborn. d.    The State registrar shall compile the data and transmit the data to the Department of Health on a yearly basis.  The Department of Health shall evaluate the data.  No later than three years after the effective date of this act, the Commissioner of Health shall report to the Governor, and to the Legislature pursuant to section 2 of P.L.1991, c.164 (C.52:14-19.1), an analysis of the aggregated data and any recommendations for legislative action that the commissioner deems appropriate. 2.    This act shall take effect immediately.
