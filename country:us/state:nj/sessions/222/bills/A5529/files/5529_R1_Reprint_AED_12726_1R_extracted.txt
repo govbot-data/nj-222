@@ -1,0 +1,10 @@
+Title: A5529 1R
+Official Title: 
+Source: versions - Reprint AED 12/7/26 1R
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+A5529 1R [First Reprint] ASSEMBLY, No. 5529 STATE OF NEW JERSEY 222nd LEGISLATURE INTRODUCED SEPTEMBER 17, 2026 Sponsored by: Assemblywoman  HEATHER SIMMONS District 3 (Cumberland, Gloucester and Salem) Assemblywoman  ROSAURA "ROSY" BAGOLIE District 27 (Essex and Passaic) SYNOPSIS Requires public school employee to be natural person. CURRENT VERSION OF TEXT As reported by the Assembly Education Committee on December 7, 2026, with amendments. An Act concerning public school employees and supplementing chapter 6 of Title 18A of the New Jersey Statutes. Be It Enacted by the Senate and General Assembly of the State of New Jersey: 1.    A public school employee or an individual performing services in a public school pursuant to a contract with a board of education or board of trustees of a charter school or renaissance school project shall be a natural person.  This section shall apply to positions including, but not limited to, the following: principal; assistant principal; vice principal; superintendent of schools; school business administrator; school administrator; teacher; substitute teacher; teacher aide; child study team member; school library staff member; school physician; school psychologist; school nurse; school counselor; 1school athletic trainer or licensed athletic trainer;1 custodian; school maintenance worker; cafeteria worker; school bus driver; school bus aide; school law enforcement officer; school secretary or clerical worker; or any other position which involves regular contact with students. 2. This act shall take effect immediately.
