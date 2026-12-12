@@ -1,0 +1,10 @@
+Title: A1429 1R
+Official Title: 
+Source: versions - Reprint AED 10/15/26 1R
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+A1429 1R [First Reprint] ASSEMBLY, No. 1429 STATE OF NEW JERSEY 222nd LEGISLATURE PRE-FILED FOR INTRODUCTION IN THE 2026 SESSION Sponsored by: Assemblyman ERIK K. SIMONSEN District 1 (Atlantic, Cape May and Cumberland) Assemblyman  DAVID BAILEY, JR. District 3 (Cumberland, Gloucester and Salem) Co-Sponsored by: Assemblyman McClellan, Assemblywoman Flynn, Assemblyman Scharfenberger, Assemblywomen Reynolds-Jackson, Fantasia and Assemblyman Angelozzi SYNOPSIS Permits board of education to employ certain veterans in coaching positions in school district's interscholastic athletic program. CURRENT VERSION OF TEXT As reported by the Assembly Education Committee on October 15, 2026, with amendments. An Act concerning employment of certain veterans and supplementing Title 18A of the New Jersey Statutes. Be It Enacted by the Senate and General Assembly of the State of New Jersey: 1.    a.  Notwithstanding any law, rule, or regulation to the contrary, a board of education may employ an eligible veteran who is not the holder of a New Jersey teaching certificate or substitute credential in a full-time or part-time coaching position in the district’s interscholastic athletic program. b.    As used in this section, “eligible veteran” means any resident of the State who has 1: (1)1 been honorably discharged or released under honorable circumstances from military service in any branch of the Armed Forces of the United States, or a reserve component thereof, following at least four years of military service 1; and (2)   undergone a criminal history record check pursuant to section 1 of P.L.1986, c.116 (C.18A:6-7.1)1. 2.    This act shall take effect immediately.
