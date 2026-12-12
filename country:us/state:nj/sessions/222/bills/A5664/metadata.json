@@ -31,11 +31,11 @@
       }
     },
     {
-      "description": "Reported out of Assembly Committee with Amendments, 2nd Reading",
+      "description": "Reported out of Assembly Committee with Amendments and Referred to Assembly Commerce and Economic Development Committee",
       "date": "2026-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
-        "committee-passage"
+        "referral-committee"
       ],
       "related_entities": [],
       "_processing": {
@@ -161,6 +161,6 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-11T21:26:12.535436Z",
-    "logs_latest_update": "2026-12-11T21:23:24Z"
+    "logs_latest_update": "2026-12-12T08:04:11Z"
   }
 }

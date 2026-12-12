@@ -256,6 +256,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Sweeney, Marisa\"}",
       "organization_id": null
+    },
+    {
+      "name": "Auth, Robert",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Auth, Robert\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
