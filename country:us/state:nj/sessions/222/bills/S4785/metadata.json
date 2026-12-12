@@ -108,7 +108,8 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-01T22:24:20.249264Z",
-    "logs_latest_update": "2026-12-01T22:22:47Z"
+    "text_extraction_latest_update": "2026-12-12T08:32:12.731525Z",
+    "logs_latest_update": "2026-12-01T22:22:47Z",
+    "text_extraction_from_logs_update": "2026-12-01T22:22:47Z"
   }
 }
