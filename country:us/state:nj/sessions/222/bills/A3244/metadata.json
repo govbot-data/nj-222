@@ -255,6 +255,14 @@
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_I1.PDF",
           "media_type": "application/pdf"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_I2.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_I2.PDF",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -267,17 +275,6 @@
       "links": [
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_S1.HTM",
-          "media_type": ""
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Technical Report AST 12/10/26 TR",
-      "links": [
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_T1.HTM",
           "media_type": ""
         }
       ],

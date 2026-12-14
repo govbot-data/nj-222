@@ -17,7 +17,21 @@
       "identifier": "ocd-bill-nj-222-s5094"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-14T21:32:10Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "McKeon, John F.",
@@ -28,11 +42,21 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "A 5948",
+      "legislative_session": "222",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [],
   "documents": [],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5094",
+      "note": ""
+    },
     {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
@@ -47,6 +71,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T08:09:32.433102Z",
-    "text_extraction_from_logs_update": ""
+    "text_extraction_from_logs_update": "",
+    "logs_latest_update": "2026-12-14T21:32:10Z"
   }
 }

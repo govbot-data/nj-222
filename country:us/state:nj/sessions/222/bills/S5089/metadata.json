@@ -16,7 +16,21 @@
       "identifier": "ocd-bill-nj-222-s5089"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-14T21:32:12Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "Mukherji, Raj",
@@ -47,6 +61,10 @@
   "citations": [],
   "sources": [
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5089",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -60,6 +78,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T09:19:51.470023Z",
-    "text_extraction_from_logs_update": ""
+    "text_extraction_from_logs_update": "",
+    "logs_latest_update": "2026-12-14T21:32:12Z"
   }
 }

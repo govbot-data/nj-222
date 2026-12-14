@@ -96,24 +96,21 @@
       ],
       "date": "",
       "classification": ""
-    },
+    }
+  ],
+  "documents": [
     {
-      "note": "Reprint SLP 12/10/26",
+      "note": "Statement SLP 12/10/26",
       "links": [
         {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5000/4683_R1a.HTM",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5000/4683_R1a.PDF",
-          "media_type": "application/pdf"
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5000/4683_S1.HTM",
+          "media_type": ""
         }
       ],
       "date": "",
       "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {
