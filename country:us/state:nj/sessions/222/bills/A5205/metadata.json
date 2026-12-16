@@ -121,6 +121,18 @@
       "_processing": {
         "log_file_created": "2026-12-10T20:07:48Z"
       }
+    },
+    {
+      "description": "Reported out of Senate Committee, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -245,6 +257,17 @@
   ],
   "documents": [
     {
+      "note": "Legislative Fiscal Estimate 12/15/26 1R ACS A5208",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5205_E1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Statement AED 9/14/26 ACS A5208",
       "links": [
         {
@@ -265,10 +288,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Statement SBA 12/14/26 1R ACS A5208",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5205_S3.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5205",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5205",
       "note": ""
@@ -318,7 +356,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T20:07:48Z",
+    "logs_latest_update": "2026-12-16T00:45:08Z",
     "text_extraction_latest_update": "2026-12-12T08:12:29.301443Z",
     "text_extraction_from_logs_update": "2026-12-10T20:07:48Z"
   }

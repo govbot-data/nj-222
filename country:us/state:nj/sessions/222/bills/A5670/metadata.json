@@ -41,6 +41,18 @@
       "_processing": {
         "log_file_created": "2026-12-08T15:54:22Z"
       }
+    },
+    {
+      "description": "Reported out of Assembly Committee with Amendments, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -83,6 +95,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Spearman, William W.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Bailey, David",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bailey, David\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -122,6 +142,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reprint AAP 12/14/26 2R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5670_R2.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5670_R2.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -135,10 +170,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Statement AAP 12/14/26 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5670_S2.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5670",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5670",
       "note": ""
@@ -161,7 +211,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T08:20:28.587376Z",
-    "logs_latest_update": "2026-12-08T15:54:22Z",
+    "logs_latest_update": "2026-12-16T00:45:07Z",
     "text_extraction_from_logs_update": "2026-12-08T15:54:22Z"
   }
 }

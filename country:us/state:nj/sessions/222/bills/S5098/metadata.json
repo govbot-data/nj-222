@@ -17,7 +17,16 @@
     }
   ],
   "actions": [],
-  "sponsorships": [],
+  "sponsorships": [
+    {
+      "name": "Moriarty, Paul D.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Moriarty, Paul D.\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [
     {
       "identifier": "A 5607",

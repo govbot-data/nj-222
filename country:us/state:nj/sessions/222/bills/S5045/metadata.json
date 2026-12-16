@@ -1,7 +1,7 @@
 {
   "legislative_session": "222",
   "identifier": "S5045",
-  "title": "Revises law on data brokers and disclosure of personal information.",
+  "title": "Modifies laws on data brokers and disclosure of personal information.*",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -52,6 +52,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-08T15:54:23Z"
+      }
+    },
+    {
+      "description": "Reported from Senate Committee as a Substitute, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:08Z"
       }
     }
   ],
@@ -110,6 +120,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Committee Substitute SBA 12/14/26 SCS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5500/5045_U1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5500/5045_U1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -123,10 +148,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Statement SBA 12/14/26 SCS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5500/5045_S2.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
       "note": ""
@@ -153,7 +193,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T10:03:11.101461Z",
-    "logs_latest_update": "2026-12-08T15:54:23Z",
+    "logs_latest_update": "2026-12-16T00:45:08Z",
     "text_extraction_from_logs_update": "2026-12-08T15:54:23Z"
   }
 }

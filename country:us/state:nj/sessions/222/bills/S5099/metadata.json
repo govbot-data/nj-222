@@ -18,7 +18,16 @@
     }
   ],
   "actions": [],
-  "sponsorships": [],
+  "sponsorships": [
+    {
+      "name": "Steinhardt, Douglas J.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Steinhardt, Douglas J.\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [
     {
       "identifier": "A 2654",

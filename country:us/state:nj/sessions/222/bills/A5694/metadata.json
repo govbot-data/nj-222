@@ -41,6 +41,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:05:08Z"
       }
+    },
+    {
+      "description": "Reported out of Assembly Committee, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -79,6 +91,17 @@
   ],
   "documents": [
     {
+      "note": "Legislative Fiscal Estimate 12/14/26; as introduced",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5694_E1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Statement ACE 12/3/26",
       "links": [
         {
@@ -88,10 +111,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Statement AAP 12/14/26",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5694_S2.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
       "note": ""
@@ -114,7 +152,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T09:55:27.770344Z",
-    "logs_latest_update": "2026-12-04T05:05:08Z",
+    "logs_latest_update": "2026-12-16T00:45:09Z",
     "text_extraction_from_logs_update": "2026-12-04T05:05:08Z"
   }
 }

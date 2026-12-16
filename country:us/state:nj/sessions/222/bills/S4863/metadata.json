@@ -1,7 +1,7 @@
 {
   "legislative_session": "222",
   "identifier": "S4863",
-  "title": "\"Election Integrity and Voter Protection Act\"; restricts presence of active duty military and certain law enforcement near polling places and ballot drop boxes.",
+  "title": "Concerns deployment of State and federal military or law enforcement officers at polling places in NJ.*",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -39,6 +39,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-10T20:07:49Z"
+      }
+    },
+    {
+      "description": "Reported from Senate Committee as a Substitute, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:08Z"
       }
     }
   ],
@@ -98,11 +108,42 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Committee Substitute SBA 12/14/26 SCS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5000/4863_U1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5000/4863_U1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Statement SBA 12/14/26 SCS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5000/4863_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4863",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S4863",
       "note": ""
@@ -124,7 +165,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T20:07:49Z",
+    "logs_latest_update": "2026-12-16T00:45:08Z",
     "text_extraction_latest_update": "2026-12-12T10:09:10.503546Z",
     "text_extraction_from_logs_update": "2026-12-10T20:07:49Z"
   }

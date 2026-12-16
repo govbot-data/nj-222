@@ -34,14 +34,6 @@
   ],
   "sponsorships": [
     {
-      "name": "O'Scanlon, Declan J.",
-      "classification": "primary",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"O'Scanlon, Declan J.\"}",
-      "organization_id": null
-    },
-    {
       "name": "Johnson, Gordon M.",
       "classification": "primary",
       "entity_type": "person",

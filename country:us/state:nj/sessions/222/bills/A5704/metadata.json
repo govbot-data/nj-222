@@ -41,6 +41,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:05:07Z"
       }
+    },
+    {
+      "description": "Reported out of Assembly Committee, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -58,6 +70,22 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Lopez, Yvonne\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Calabrese, Clinton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Calabrese, Clinton\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stewart, Kenyatta",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stewart, Kenyatta\"}",
       "organization_id": null
     }
   ],
@@ -87,6 +115,17 @@
   ],
   "documents": [
     {
+      "note": "Legislative Fiscal Estimate 12/15/26; as introduced",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5704_E1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Statement AHO 12/3/26",
       "links": [
         {
@@ -96,10 +135,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Statement AAP 12/14/26",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5704_S2.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5704",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5704",
       "note": ""
@@ -122,7 +176,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T08:12:44.001764Z",
-    "logs_latest_update": "2026-12-04T05:05:07Z",
+    "logs_latest_update": "2026-12-16T00:45:06Z",
     "text_extraction_from_logs_update": "2026-12-04T05:05:07Z"
   }
 }

@@ -161,6 +161,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karabinchak, Robert J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rowan, Maureen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rowan, Maureen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Park, Ellen J.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Park, Ellen J.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -181,7 +197,7 @@
       "classification": ""
     },
     {
-      "note": "Assembly Committee Substitute AAP 10/22/26 A2188 ACS",
+      "note": "Assembly Committee Substitute AAP 10/22/26 ACS A2188",
       "links": [
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2181_U1.HTM",

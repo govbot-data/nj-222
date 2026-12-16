@@ -17,7 +17,16 @@
     }
   ],
   "actions": [],
-  "sponsorships": [],
+  "sponsorships": [
+    {
+      "name": "Diegnan, Patrick J.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Diegnan, Patrick J.\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [
     {
       "identifier": "A 5852",

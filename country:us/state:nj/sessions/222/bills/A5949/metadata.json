@@ -17,7 +17,16 @@
     }
   ],
   "actions": [],
-  "sponsorships": [],
+  "sponsorships": [
+    {
+      "name": "Morales, Carmen Theresa",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Morales, Carmen Theresa\"}",
+      "organization_id": null
+    }
+  ],
   "related_bills": [],
   "versions": [],
   "documents": [],

@@ -47,6 +47,22 @@
       "primary": true,
       "person_id": "~{\"name\": \"Angelozzi, Anthony\"}",
       "organization_id": null
+    },
+    {
+      "name": "Freiman, Roy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Freiman, Roy\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McCoy, Tennille R.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCoy, Tennille R.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -61,11 +77,11 @@
       "note": "Introduced Version",
       "links": [
         {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5270_I1.HTM",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5270_I2.HTM",
           "media_type": "text/html"
         },
         {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5270_I1.PDF",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5270_I2.PDF",
           "media_type": "application/pdf"
         }
       ],

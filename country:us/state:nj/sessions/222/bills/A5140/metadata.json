@@ -55,6 +55,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Swain, Lisa\"}",
       "organization_id": null
+    },
+    {
+      "name": "Peterpaul, Luanne M.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peterpaul, Luanne M.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

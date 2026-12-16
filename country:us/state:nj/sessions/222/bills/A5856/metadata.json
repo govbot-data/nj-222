@@ -47,6 +47,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Karabinchak, Robert J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Park, Ellen J.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Park, Ellen J.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

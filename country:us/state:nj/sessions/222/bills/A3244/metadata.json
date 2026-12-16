@@ -235,6 +235,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Park, Ellen J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Collazos-Gill, Alixon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Collazos-Gill, Alixon\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -248,14 +256,6 @@
     {
       "note": "Introduced Version",
       "links": [
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_I1.HTM",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_I1.PDF",
-          "media_type": "application/pdf"
-        },
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3244_I2.HTM",
           "media_type": "text/html"

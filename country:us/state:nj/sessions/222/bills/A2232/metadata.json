@@ -77,6 +77,18 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:13:39Z"
       }
+    },
+    {
+      "description": "Reported out of Senate Committee with Amendments, 2nd Reading",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:45:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -221,6 +233,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reprint SBA 12/14/26 3R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2232_R3.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2232_R3.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -256,10 +283,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Statement SBA 12/14/26 2R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2232_S3.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2232",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A2232",
       "note": ""
@@ -293,7 +335,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:13:39Z",
+    "logs_latest_update": "2026-12-16T00:45:05Z",
     "text_extraction_latest_update": "2026-12-12T09:39:36.351793Z",
     "text_extraction_from_logs_update": "2026-11-27T20:13:39Z"
   }

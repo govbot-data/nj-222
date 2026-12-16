@@ -143,6 +143,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Barlas, Al\"}",
       "organization_id": null
+    },
+    {
+      "name": "McCoy, Tennille R.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCoy, Tennille R.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

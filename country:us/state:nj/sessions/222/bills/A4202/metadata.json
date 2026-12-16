@@ -68,6 +68,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Angelozzi, Anthony\"}",
       "organization_id": null
+    },
+    {
+      "name": "Collazos-Gill, Alixon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Collazos-Gill, Alixon\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -110,6 +118,17 @@
     }
   ],
   "documents": [
+    {
+      "note": "Legislative Fiscal Estimate 12/15/26; ACS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A4500/4202_E1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Statement APS 10/19/26 ACS",
       "links": [
