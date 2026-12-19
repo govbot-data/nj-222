@@ -54,6 +54,16 @@
       "_processing": {
         "log_file_created": "2026-10-23T09:15:06Z"
       }
+    },
+    {
+      "description": "Substituted by S3482 (1R)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:53Z"
+      }
     }
   ],
   "sponsorships": [
@@ -71,6 +81,30 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Simmons, Heather\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Peterpaul, Luanne M.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Peterpaul, Luanne M.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Inganamort, Michael",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Inganamort, Michael\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Fantasia, Dawn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Fantasia, Dawn\"}",
       "organization_id": null
     }
   ],
@@ -126,6 +160,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5611",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -139,7 +177,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T09:33:21.330316Z",
-    "logs_latest_update": "2026-10-23T09:15:06Z",
+    "logs_latest_update": "2026-12-19T10:20:53Z",
     "text_extraction_from_logs_update": "2026-10-23T09:15:06Z"
   }
 }

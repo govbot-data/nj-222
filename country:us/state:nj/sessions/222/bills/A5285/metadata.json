@@ -408,6 +408,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Park, Ellen J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Bergen, Brian",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bergen, Brian\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dunn, Aura K.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Dunn, Aura K.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

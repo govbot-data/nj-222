@@ -42,6 +42,18 @@
       "_processing": {
         "log_file_created": "2026-10-06T11:09:39Z"
       }
+    },
+    {
+      "description": "Assembly Floor Amendment Passed (Quijano) (Voice)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -91,6 +103,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reprint Assembly 12/17/26 2R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2349_R2.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2349_R2.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -104,10 +131,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Floor Statement Assembly 12/17/26 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2349_S2.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2349",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A2349",
       "note": ""
@@ -129,7 +171,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-06T11:09:39Z",
+    "logs_latest_update": "2026-12-19T10:20:52Z",
     "text_extraction_latest_update": "2026-12-12T09:07:26.519010Z",
     "text_extraction_from_logs_update": "2026-10-06T11:09:39Z"
   }

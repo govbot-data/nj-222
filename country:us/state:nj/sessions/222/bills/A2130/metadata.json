@@ -41,6 +41,18 @@
       "_processing": {
         "log_file_created": "2026-08-09T05:11:00Z"
       }
+    },
+    {
+      "description": "Passed Assembly (74-0-0)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:50Z"
+      }
     }
   ],
   "sponsorships": [
@@ -83,6 +95,38 @@
       "primary": false,
       "person_id": "~{\"name\": \"Karabinchak, Robert J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Peterson, Erik",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peterson, Erik\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Venezia, Michael",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Venezia, Michael\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brennan, Katie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brennan, Katie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Haider, Shama A.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Haider, Shama A.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -101,21 +145,6 @@
       ],
       "date": "",
       "classification": ""
-    },
-    {
-      "note": "Introduced Version ATR 6/1/26 TR",
-      "links": [
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2130_I2.HTM",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2130_I2.PDF",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
     }
   ],
   "documents": [
@@ -129,10 +158,25 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Technical Report ATR 6/1/26 TR",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2130_T1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2130",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A2130",
       "note": ""
@@ -154,7 +198,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-09T05:11:00Z",
+    "logs_latest_update": "2026-12-19T10:20:50Z",
     "text_extraction_latest_update": "2026-12-12T09:45:22.296211Z",
     "text_extraction_from_logs_update": "2026-08-09T05:11:00Z"
   }

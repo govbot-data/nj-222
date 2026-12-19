@@ -40,6 +40,16 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:13:37Z"
       }
+    },
+    {
+      "description": "Substituted by S4304 (1R)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -73,6 +83,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Brennan, Katie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stanley, Sterley S.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stanley, Sterley S.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Freiman, Roy",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Freiman, Roy\"}",
       "organization_id": null
     }
   ],
@@ -139,6 +165,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2774",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -151,7 +181,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:13:37Z",
+    "logs_latest_update": "2026-12-19T10:20:52Z",
     "text_extraction_latest_update": "2026-12-12T08:09:15.016162Z",
     "text_extraction_from_logs_update": "2026-11-27T20:13:37Z"
   }

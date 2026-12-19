@@ -41,6 +41,30 @@
       "_processing": {
         "log_file_created": "2026-12-01T22:22:45Z"
       }
+    },
+    {
+      "description": "Passed Senate (23-14)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:51Z"
+      }
+    },
+    {
+      "description": "Received in the Assembly, Referred to Assembly Education Committee",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -53,10 +77,26 @@
       "organization_id": null
     },
     {
+      "name": "Moriarty, Paul D.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Moriarty, Paul D.\"}",
+      "organization_id": null
+    },
+    {
       "name": "McKnight, Angela V.",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
+      "person_id": "~{\"name\": \"McKnight, Angela V.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "McKnight, Angela V.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
       "person_id": "~{\"name\": \"McKnight, Angela V.\"}",
       "organization_id": null
     }
@@ -124,6 +164,14 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5013",
+      "note": ""
+    },
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5013",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -136,7 +184,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-01T22:22:45Z",
+    "logs_latest_update": "2026-12-19T10:20:51Z",
     "text_extraction_latest_update": "2026-12-12T08:36:22.385554Z",
     "text_extraction_from_logs_update": "2026-12-01T22:22:45Z"
   }

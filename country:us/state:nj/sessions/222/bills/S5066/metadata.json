@@ -54,6 +54,16 @@
       "_processing": {
         "log_file_created": "2026-12-16T00:45:09Z"
       }
+    },
+    {
+      "description": "Substituted by A5866 (1R)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -63,6 +73,30 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Turner, Shirley K.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ruiz, M. Teresa",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ruiz, M. Teresa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Burgess, Renee C.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Burgess, Renee C.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Timberlake, Britnee N.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Timberlake, Britnee N.\"}",
       "organization_id": null
     }
   ],
@@ -144,6 +178,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5066",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -157,7 +195,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-16T00:46:21.546610Z",
-    "logs_latest_update": "2026-12-16T00:45:09Z",
+    "logs_latest_update": "2026-12-19T10:20:51Z",
     "text_extraction_from_logs_update": "2026-12-16T00:45:09Z"
   }
 }

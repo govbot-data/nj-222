@@ -39,6 +39,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Karabinchak, Robert J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Venezia, Michael",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Venezia, Michael\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

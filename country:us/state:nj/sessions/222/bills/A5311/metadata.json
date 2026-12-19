@@ -66,6 +66,38 @@
       "_processing": {
         "log_file_created": "2026-12-16T00:45:07Z"
       }
+    },
+    {
+      "description": "Motion To Aa (Sauickie)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:52Z"
+      }
+    },
+    {
+      "description": "Motion To Table (Greenwald) (42-22-0)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:52Z"
+      }
+    },
+    {
+      "description": "Passed Assembly (46-21-0)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -188,6 +220,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Rodriguez, Ed\"}",
       "organization_id": null
+    },
+    {
+      "name": "Haider, Shama A.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Haider, Shama A.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -309,6 +349,18 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5311",
+      "note": ""
+    },
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5311",
+      "note": ""
+    },
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5311",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -321,7 +373,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T00:45:07Z",
+    "logs_latest_update": "2026-12-19T10:20:52Z",
     "text_extraction_latest_update": "2026-12-16T00:48:30.798887Z",
     "text_extraction_from_logs_update": "2026-12-16T00:45:07Z"
   }

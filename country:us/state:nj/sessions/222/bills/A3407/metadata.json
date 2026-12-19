@@ -7,7 +7,6 @@
     "bill"
   ],
   "subject": [
-    "CHILD CUSTOD",
     "EDUCATION",
     "HIGHER ED"
   ],
@@ -55,6 +54,18 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:13:34Z"
       }
+    },
+    {
+      "description": "Passed Assembly (70-0-5)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -83,7 +94,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5106",
+      "legislative_session": "222",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced Version",
@@ -166,6 +183,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A3407",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -178,7 +199,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:13:34Z",
+    "logs_latest_update": "2026-12-19T10:20:51Z",
     "text_extraction_latest_update": "2026-12-12T10:10:10.447735Z",
     "text_extraction_from_logs_update": "2026-11-27T20:13:34Z"
   }

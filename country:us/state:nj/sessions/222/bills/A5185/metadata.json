@@ -53,6 +53,16 @@
       "_processing": {
         "log_file_created": "2026-12-16T00:45:06Z"
       }
+    },
+    {
+      "description": "Substituted by S4395 (1R)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:50Z"
+      }
     }
   ],
   "sponsorships": [
@@ -102,6 +112,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Verrelli, Anthony S.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bhalla, Ravi S.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bhalla, Ravi S.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sampson, William B.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sampson, William B.\"}",
       "organization_id": null
     }
   ],
@@ -157,6 +183,17 @@
       "classification": ""
     },
     {
+      "note": "Legislative Fiscal Estimate 12/18/26; 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A5500/5185_E2.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Statement AHN 6/15/26",
       "links": [
         {
@@ -194,6 +231,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5185",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -206,7 +247,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T00:45:06Z",
+    "logs_latest_update": "2026-12-19T10:20:50Z",
     "text_extraction_latest_update": "2026-12-16T00:47:57.776483Z",
     "text_extraction_from_logs_update": "2026-12-16T00:45:06Z"
   }

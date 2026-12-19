@@ -39,6 +39,16 @@
       "_processing": {
         "log_file_created": "2026-12-11T21:23:22Z"
       }
+    },
+    {
+      "description": "Substituted by S2275 (3R)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:50Z"
+      }
     }
   ],
   "sponsorships": [
@@ -80,6 +90,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Sampson, William B.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brennan, Katie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brennan, Katie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Onyema, Chigozie U.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Onyema, Chigozie U.\"}",
       "organization_id": null
     }
   ],
@@ -146,6 +172,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2244",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -158,7 +188,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T21:23:22Z",
+    "logs_latest_update": "2026-12-19T10:20:50Z",
     "text_extraction_latest_update": "2026-12-12T09:23:05.501787Z",
     "text_extraction_from_logs_update": "2026-12-11T21:23:22Z"
   }

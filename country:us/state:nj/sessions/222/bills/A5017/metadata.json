@@ -71,6 +71,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Miller, Cody D.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Schaer, Gary S.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Schaer, Gary S.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

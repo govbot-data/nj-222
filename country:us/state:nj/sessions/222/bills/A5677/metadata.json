@@ -41,6 +41,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T05:05:10Z"
       }
+    },
+    {
+      "description": "Passed Assembly (67-6-2)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -58,6 +70,30 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Murphy, Carol A.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Speight, Shanique",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Speight, Shanique\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stanley, Sterley S.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Stanley, Sterley S.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Peterpaul, Luanne M.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Peterpaul, Luanne M.\"}",
       "organization_id": null
     }
   ],
@@ -109,6 +145,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5677",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -122,7 +162,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-12T08:10:17.691123Z",
-    "logs_latest_update": "2026-12-04T05:05:10Z",
+    "logs_latest_update": "2026-12-19T10:20:51Z",
     "text_extraction_from_logs_update": "2026-12-04T05:05:10Z"
   }
 }

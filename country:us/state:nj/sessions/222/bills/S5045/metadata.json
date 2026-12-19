@@ -63,6 +63,16 @@
       "_processing": {
         "log_file_created": "2026-12-16T00:45:08Z"
       }
+    },
+    {
+      "description": "Substituted by A5828 (ACS)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:51Z"
+      }
     }
   ],
   "sponsorships": [
@@ -180,6 +190,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -193,7 +207,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-16T00:47:21.274163Z",
-    "logs_latest_update": "2026-12-16T00:45:08Z",
+    "logs_latest_update": "2026-12-19T10:20:51Z",
     "text_extraction_from_logs_update": "2026-12-16T00:45:08Z"
   }
 }

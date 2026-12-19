@@ -53,6 +53,18 @@
       "_processing": {
         "log_file_created": "2026-12-16T00:45:06Z"
       }
+    },
+    {
+      "description": "Passed Assembly (59-10-4)",
+      "date": "2026-12-17T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:20:52Z"
+      }
     }
   ],
   "sponsorships": [
@@ -73,11 +85,27 @@
       "organization_id": null
     },
     {
+      "name": "Verrelli, Anthony S.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Verrelli, Anthony S.\"}",
+      "organization_id": null
+    },
+    {
       "name": "Sampson, William B.",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Sampson, William B.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Collazos-Gill, Alixon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Collazos-Gill, Alixon\"}",
       "organization_id": null
     }
   ],
@@ -90,14 +118,29 @@
   ],
   "versions": [
     {
-      "note": "Reprint AAP 12/14/26 1R",
+      "note": "Introduced Version",
       "links": [
         {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_R1a.HTM",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_I1.HTM",
           "media_type": "text/html"
         },
         {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_R1a.PDF",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_I1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reprint AAP 12/14/26 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_R1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_R1.PDF",
           "media_type": "application/pdf"
         }
       ],
@@ -111,6 +154,17 @@
       "links": [
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_E1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Legislative Fiscal Estimate 12/18/26; 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_E2.HTM",
           "media_type": ""
         }
       ],
@@ -143,7 +197,7 @@
       "note": "Technical Report AEN 3/16/26 TR",
       "links": [
         {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_T1.HTM",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A3500/3383_T2.HTM",
           "media_type": ""
         }
       ],
@@ -153,6 +207,10 @@
   ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A3383",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A3383",
       "note": ""
@@ -178,7 +236,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T00:45:06Z",
+    "logs_latest_update": "2026-12-19T10:20:52Z",
     "text_extraction_latest_update": "2026-12-16T00:46:41.582288Z",
     "text_extraction_from_logs_update": "2026-12-16T00:45:06Z"
   }

@@ -42,18 +42,6 @@
       "_processing": {
         "log_file_created": "2026-12-08T15:54:22Z"
       }
-    },
-    {
-      "description": "Referred to Senate Budget and Appropriations Committee",
-      "date": "2026-12-07T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-08T15:54:22Z"
-      }
     }
   ],
   "sponsorships": [
@@ -152,10 +140,6 @@
   ],
   "citations": [],
   "sources": [
-    {
-      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4161",
-      "note": ""
-    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S4161",
       "note": ""

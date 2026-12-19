@@ -39,6 +39,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Kearney, Vincent M.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Kennedy, James J.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kennedy, James J.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
