@@ -1,0 +1,10 @@
+Title: A5962
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+A5962 ASSEMBLY, No. 5962 STATE OF NEW JERSEY 222nd LEGISLATURE INTRODUCED DECEMBER 17, 2026 Sponsored by: Assemblywoman  MARISA SWEENEY District 25 (Morris and Passaic) SYNOPSIS Makes supplemental appropriation of $500,000 to DEP for administration and operations of Highlands Council. CURRENT VERSION OF TEXT As introduced. A Supplement to the annual appropriations act for the fiscal year ending June 30, 2027, P.L.2026, c.27. Be It Enacted by the Senate and the General Assembly of the State of New Jersey: 1.  In addition to the amounts appropriated under P.L.2026, c.27, the annual appropriations act for the fiscal year ending June 30, 2027, there is appropriated from the General Fund the following amount for the purpose specified: 42 DEPARTMENT OF ENVIRONMENTAL PROTECTION 40 Community Development and Environmental Management 46 Environmental Planning and Administration STATE AID 99-4800  Administration and Support Services .................... $500,000 Total State Aid Appropriation, Environmental Planning and Administration $500,000 State Aid: 99    Administration and Operations of the Highlands Council          ($500,000) 2.  This act shall take effect immediately. STATEMENT This bill makes a supplemental appropriation of $500,000 to the Department of Environmental Protection, for the administration and operations of the Highlands Council.  These State Aid funds are intended to be used by the Highlands Water Protection and Planning Council (council) to increase the council’s annual operational budget and hire additional staff, thereby adequately overseeing programs funded through the council.
