@@ -871,7 +871,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:12-17",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:12-18 to 2C:12-20",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S2260",
@@ -938,7 +955,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "2C:12-17, 2C:12-18 to 2C:12-20 et al"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -948,6 +967,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-21T04:44:12Z",
     "text_extraction_latest_update": "2026-12-12T08:30:19.982143Z",
-    "text_extraction_from_logs_update": "2026-08-21T04:44:12Z"
+    "text_extraction_from_logs_update": "2026-08-21T04:44:12Z",
+    "content_latest_update": "2026-12-31T17:58:36Z"
   }
 }

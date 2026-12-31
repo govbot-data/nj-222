@@ -230,7 +230,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "Appropriation"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",

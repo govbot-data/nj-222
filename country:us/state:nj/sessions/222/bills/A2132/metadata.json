@@ -336,7 +336,32 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "27:25-38.1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "Notes to 27:25-30",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "34:16-53",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A2132",
@@ -375,7 +400,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "27:25-38.1 and Notes to 27:25-30 & 34:16-53"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -385,6 +412,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:59Z",
     "text_extraction_latest_update": "2026-12-12T08:13:23.895166Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z",
+    "content_latest_update": "2026-12-31T17:58:42Z"
   }
 }

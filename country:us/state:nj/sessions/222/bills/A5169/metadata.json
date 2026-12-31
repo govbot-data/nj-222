@@ -291,7 +291,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2A:50-81",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2A:50-82",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5169",
@@ -330,7 +347,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "2A:50-81 and 2A:50-82"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -340,6 +359,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:58Z",
     "text_extraction_latest_update": "2026-12-12T08:05:10.949949Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:58Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:58Z",
+    "content_latest_update": "2026-12-31T17:58:36Z"
   }
 }

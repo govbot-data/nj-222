@@ -354,7 +354,32 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:44-3.1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:20-10.3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:20-11.3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5154",
@@ -405,7 +430,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "2C:44-3.1, 2C:20-10.3, 2C:20-11.3 et al."
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -415,6 +442,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:59Z",
     "text_extraction_latest_update": "2026-12-12T08:35:42.500881Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z",
+    "content_latest_update": "2026-12-31T17:58:37Z"
   }
 }

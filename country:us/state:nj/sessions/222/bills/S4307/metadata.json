@@ -300,7 +300,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "36:2-3.1 to 36:2-3.3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S4307",
@@ -343,7 +352,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "36:2-3.1 to 36:2-3.3 and Note to ss.4,5 et al"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -353,6 +364,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-28T10:28:53Z",
     "text_extraction_latest_update": "2026-12-12T08:54:24.221454Z",
-    "text_extraction_from_logs_update": "2026-10-28T10:28:53Z"
+    "text_extraction_from_logs_update": "2026-10-28T10:28:53Z",
+    "content_latest_update": "2026-12-31T17:58:42Z"
   }
 }

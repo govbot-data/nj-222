@@ -521,7 +521,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "39:3-27.174",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "39:3-27.175",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A2391",
@@ -580,7 +597,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "39:3-27.174 and 39:3-27.175"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -590,6 +609,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:57Z",
     "text_extraction_latest_update": "2026-12-12T08:06:11.279283Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:57Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:57Z",
+    "content_latest_update": "2026-12-31T17:58:36Z"
   }
 }

@@ -293,7 +293,32 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "45:15-9",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "45:15-16.2a",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "45:15-16.2b",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A4947",
@@ -332,7 +357,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "45:15-9, 45:15-16.2a & 45:15-16.2b et al."
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -342,6 +369,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:57Z",
     "text_extraction_latest_update": "2026-12-12T08:51:32.670080Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:57Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:57Z",
+    "content_latest_update": "2026-12-31T17:58:42Z"
   }
 }

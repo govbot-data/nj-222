@@ -285,7 +285,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "TEMPORARY & EXECUTED"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",

@@ -298,7 +298,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "40:55D-66.22 to 40:55D-66.28",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A4531",
@@ -349,7 +358,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "40:55D-66.22 to 40:55D-66.28 et al"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -359,6 +370,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T16:02:07Z",
     "text_extraction_latest_update": "2026-12-12T10:08:40.157589Z",
-    "text_extraction_from_logs_update": "2026-08-28T16:02:07Z"
+    "text_extraction_from_logs_update": "2026-08-28T16:02:07Z",
+    "content_latest_update": "2026-12-31T17:58:40Z"
   }
 }

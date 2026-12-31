@@ -335,7 +335,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "18A:33-21b2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "Note to 52:27J-3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A3882",
@@ -382,7 +399,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "18A:33-21b2 and Note to 52:27J-3"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -392,6 +411,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:59Z",
     "text_extraction_latest_update": "2026-12-12T09:59:40.758069Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z",
+    "content_latest_update": "2026-12-31T17:58:40Z"
   }
 }

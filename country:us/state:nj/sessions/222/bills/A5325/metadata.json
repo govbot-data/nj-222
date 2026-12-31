@@ -243,7 +243,48 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "14A:15-2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "15A:15-1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "22A:4-1a",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "42:2A-68",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "42:2C-93",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5325",
@@ -278,7 +319,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "14A:15-2, 15A:15-1, 22A:4-1a, 42:2A-68, 42:2C-93"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -288,6 +331,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:57Z",
     "text_extraction_latest_update": "2026-12-12T08:41:12.128191Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:57Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:57Z",
+    "content_latest_update": "2026-12-31T17:58:36Z"
   }
 }

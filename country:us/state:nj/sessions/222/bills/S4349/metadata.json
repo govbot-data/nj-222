@@ -277,7 +277,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "18A:36-38",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "18A:36-38.1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S4349",
@@ -312,7 +329,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "18A:36-38 and 18A:36-38.1"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -322,6 +341,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T20:13:38Z",
     "text_extraction_latest_update": "2026-12-12T08:13:41.769978Z",
-    "text_extraction_from_logs_update": "2026-11-27T20:13:38Z"
+    "text_extraction_from_logs_update": "2026-11-27T20:13:38Z",
+    "content_latest_update": "2026-12-31T17:58:40Z"
   }
 }

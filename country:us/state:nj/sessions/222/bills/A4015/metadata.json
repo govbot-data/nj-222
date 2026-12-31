@@ -483,7 +483,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "56:8-166.25 to 56:8-166.40",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A4015",
@@ -546,7 +555,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "56:8-166.25 to 56:8-166.40"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -556,6 +567,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-12T05:42:54Z",
     "text_extraction_latest_update": "2026-12-12T08:15:03.412121Z",
-    "text_extraction_from_logs_update": "2026-08-12T05:42:54Z"
+    "text_extraction_from_logs_update": "2026-08-12T05:42:54Z",
+    "content_latest_update": "2026-12-31T17:58:37Z"
   }
 }

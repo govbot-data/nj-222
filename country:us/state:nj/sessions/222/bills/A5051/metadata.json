@@ -266,7 +266,40 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:35-10f",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2C:35-10g",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "24:6I-45",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "24:6I-48.5",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A5051",
@@ -309,7 +342,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "2C:35-10f, 2C:35-10g, 24:6I-45, 24:6I-48.5 et al"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -319,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:59Z",
     "text_extraction_latest_update": "2026-12-12T09:03:15.549724Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z",
+    "content_latest_update": "2026-12-31T17:58:37Z"
   }
 }

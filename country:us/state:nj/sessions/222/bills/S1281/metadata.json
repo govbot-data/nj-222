@@ -379,7 +379,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "56:3-55",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "56:3-60.1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S1281",
@@ -434,7 +451,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "56:3-55 and 56:3-60.1"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -444,6 +463,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T16:02:07Z",
     "text_extraction_latest_update": "2026-12-12T08:31:01.481241Z",
-    "text_extraction_from_logs_update": "2026-08-28T16:02:07Z"
+    "text_extraction_from_logs_update": "2026-08-28T16:02:07Z",
+    "content_latest_update": "2026-12-31T17:58:42Z"
   }
 }

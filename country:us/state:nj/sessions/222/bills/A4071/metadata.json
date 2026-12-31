@@ -476,7 +476,24 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "52:17B-236.14 to 52:17B-236.18",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "2A:161-2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A4071",
@@ -547,7 +564,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "52:17B-236.14 to 52:17B-236.18, 2A:161-2 et al"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -557,6 +576,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:58Z",
     "text_extraction_latest_update": "2026-12-12T08:34:30.031817Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:58Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:58Z",
+    "content_latest_update": "2026-12-31T17:58:40Z"
   }
 }

@@ -225,7 +225,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "17:11C-78",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S1420",
@@ -264,7 +273,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "17:11C-78"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -274,6 +285,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T20:13:36Z",
     "text_extraction_latest_update": "2026-12-12T08:06:30.146015Z",
-    "text_extraction_from_logs_update": "2026-11-27T20:13:36Z"
+    "text_extraction_from_logs_update": "2026-11-27T20:13:36Z",
+    "content_latest_update": "2026-12-31T17:58:37Z"
   }
 }

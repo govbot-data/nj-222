@@ -441,7 +441,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "43:21-19",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A1516",
@@ -484,7 +493,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "43:21-19"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -494,6 +505,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:58Z",
     "text_extraction_latest_update": "2026-12-12T08:44:08.108986Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:58Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:58Z",
+    "content_latest_update": "2026-12-31T17:58:38Z"
   }
 }

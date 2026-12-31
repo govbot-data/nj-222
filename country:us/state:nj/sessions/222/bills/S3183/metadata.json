@@ -408,7 +408,32 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "48:3-120.1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "40:55D-66.11",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    },
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "40:55D-66.16",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S3183",
@@ -471,7 +496,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "48:3-120.1, 40:55D-66.11, 40:55D-66.16 et al"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -481,6 +508,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-11T08:46:18Z",
     "text_extraction_latest_update": "2026-12-12T09:38:01.515681Z",
-    "text_extraction_from_logs_update": "2026-09-11T08:46:18Z"
+    "text_extraction_from_logs_update": "2026-09-11T08:46:18Z",
+    "content_latest_update": "2026-12-31T17:58:37Z"
   }
 }

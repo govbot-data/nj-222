@@ -339,7 +339,16 @@
       "classification": ""
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "publication": "New Jersey Statutes",
+      "citation": "54A:4-17.1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S4531",
@@ -374,7 +383,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "codification": "54A:4-17.1"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/state:nj/government",
     "name": "New Jersey",
@@ -384,6 +395,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-09T05:10:59Z",
     "text_extraction_latest_update": "2026-12-12T09:20:23.174464Z",
-    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z"
+    "text_extraction_from_logs_update": "2026-08-09T05:10:59Z",
+    "content_latest_update": "2026-12-31T17:58:40Z"
   }
 }
