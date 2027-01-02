@@ -85,6 +85,7 @@
       "reason": "download_failed",
       "checked_at": "2026-12-28T21:56:27.343582Z",
       "from_logs_update": "2026-07-21T18:55:43Z"
-    }
+    },
+    "substance_rebuild": "nj/222:2027-01-02-builder-catch-up"
   }
 }
