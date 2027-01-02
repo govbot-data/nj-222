@@ -269,6 +269,7 @@
     "text_extraction_latest_update": "2026-12-31T17:59:46.405222Z",
     "text_extraction_from_logs_update": "2026-08-09T05:11:00Z",
     "content_latest_update": "2026-12-31T17:58:42Z",
-    "text_extraction_from_content_update": "2026-12-31T17:58:42Z"
+    "text_extraction_from_content_update": "2026-12-31T17:58:42Z",
+    "substance_rebuild": "nj/222:2027-01-02-builder-catch-up"
   }
 }

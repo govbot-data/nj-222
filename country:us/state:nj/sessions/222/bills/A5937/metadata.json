@@ -123,6 +123,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-16T00:48:15.312418Z",
     "text_extraction_from_logs_update": "2026-12-16T00:45:08Z",
-    "logs_latest_update": "2026-12-16T00:45:08Z"
+    "logs_latest_update": "2026-12-16T00:45:08Z",
+    "substance_rebuild": "nj/222:2027-01-02-builder-catch-up"
   }
 }

@@ -354,6 +354,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-19T10:20:52Z",
     "text_extraction_latest_update": "2026-12-19T10:23:38.749278Z",
-    "text_extraction_from_logs_update": "2026-12-19T10:20:52Z"
+    "text_extraction_from_logs_update": "2026-12-19T10:20:52Z",
+    "substance_rebuild": "nj/222:2027-01-02-builder-catch-up"
   }
 }
