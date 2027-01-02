@@ -210,9 +210,9 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-04T05:05:08Z",
-    "text_extraction_latest_update": "2026-12-12T09:51:58.011674Z",
+    "text_extraction_latest_update": "2027-01-02T17:52:49.911430Z",
     "text_extraction_from_logs_update": "2026-12-04T05:05:08Z",
-    "text_extraction_from_content_update": "versions-not-held",
+    "text_extraction_from_content_update": "",
     "substance_rebuild": "nj/222:2027-01-02-builder-catch-up"
   }
 }
