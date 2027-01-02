@@ -9,7 +9,7 @@ reader can trace any bill, action or date back to the scrape that produced it.
 |---|---|
 | Bills (2026-12-30) | 11,880: A 5,892 · S 5,095 · AJR 194 · SJR 158 · AR 155 · ACR 154 · SCR 124 · SR 108 |
 | Bills with roll-call votes | 1,260 |
-| Bill scraper | OpenStates' New Jersey scraper with one fix: it adds the New Jersey Statutes sections an enacted law is codified at as `citations`. Not sent to OpenStates yet (we send a fix after it has run well here for 3 days). Since 2026-12-31 from image `ghcr.io/govbot-openstates-scrapers/openstates-scrapers@sha256:5539e4ab4e79…` (tag `nj-codification-45ae27a50`): OpenStates' image of [`eb7fcdccb`](https://github.com/openstates/openstates-scrapers/commit/eb7fcdccb) with `scrapers/nj/bills.py` from [`45ae27a50`](https://github.com/tamara-builds/openstates-scrapers/commit/45ae27a505a64bd79915af5b95b06ee75fc5692e). The fix was written on OpenStates' [`1945e4427`](https://github.com/openstates/openstates-scrapers/commit/1945e4427f2e85d610bc7dc9e74adac886e61002); nothing under `scrapers/nj/` changed between the two |
+| Bill scraper | OpenStates' New Jersey scraper. **From 2027-01-02:** OpenStates' own image, `openstates/scrapers:latest` (`sha256:79a42f72687a…` on 2027-01-01), built from OpenStates' [`2d424d154`](https://github.com/openstates/openstates-scrapers/commit/2d424d15463f3a7a94aa36799c64128069ad6be3). That commit is govbot's citations fix, merged by OpenStates on 2027-01-01 ([openstates-scrapers#6226](https://github.com/openstates/openstates-scrapers/pull/6226)); its `scrapers/nj/bills.py` is the same file as ours. **2026-12-31 to 2027-01-01:** govbot's image of that fix, `ghcr.io/govbot-openstates-scrapers/openstates-scrapers@sha256:5539e4ab4e79…` (tag `nj-codification-45ae27a50`): OpenStates' image of [`eb7fcdccb`](https://github.com/openstates/openstates-scrapers/commit/eb7fcdccb) with `scrapers/nj/bills.py` from [`45ae27a50`](https://github.com/tamara-builds/openstates-scrapers/commit/45ae27a505a64bd79915af5b95b06ee75fc5692e) |
 | Raw scrapes | [`govbot-openstates-scrapers/nj-222-scraper`](https://github.com/govbot-openstates-scrapers/nj-222-scraper) |
 
 ## Where the data came from, in order
@@ -24,6 +24,10 @@ reader can trace any bill, action or date back to the scrape that produced it.
    fixed scrape was started by hand on 2026-12-31, right after the go-live.
    Tested first on 2026-12-31 against the live data: same 11,872 bills scraped; the only change is `citations` on
    98 bills (174 New Jersey Statutes citations) and a bookkeeping field (`extras`) on 116.
+5. **From 2027-01-02:** OpenStates' own scraper again, which now includes the same fix (table above), on
+   GitHub's runner. The first scrape on it, on 2027-01-02, was compared with the last one on the fix: the same
+   11,872 bills and 2,378 votes, with the same contents (the 174 citations on 98 bills included; only the order
+   of voters differs in 69 votes). Formatting it changed no data file (only format's own marker).
 
 ## Things to know (2026-12-31)
 
